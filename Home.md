@@ -3,6 +3,7 @@
 * [用stream提取List Bean 中某一属性转List](./用stream提取List-Bean-中某一属性转List)
 * [使用某分隔符拼接字符串数组(或List)](./使用某分隔符拼接字符串数组(或List))
 * [JSON 序列化常用注解](./JSON-序列化常用注解)
+* [SpringBoot使用Redis事务](./SpringBoot使用Redis事务)
 
 ## MySQL:
 * [Mybatis动态SQL (if,choose,foreach)](./Mybatis动态SQL-(if,choose,foreach))
