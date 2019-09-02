@@ -12,3 +12,8 @@ grep "str" file
 ```
 grep "[[:digit:]]\{1,3\}\.[[:digit:]]\{1,3\}\.[[:digit:]]\{1,3\}\.[[:digit:]]\{1,3\}"
 ```
+
+统计出现次数(借助wc命令):
+```
+grep str filename | wc -l
+```
