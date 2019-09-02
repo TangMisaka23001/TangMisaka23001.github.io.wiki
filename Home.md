@@ -1,5 +1,5 @@
 ## Java:
-* [用stream把list转为map](https://github.com/913647909/913647909.github.io/wiki/Java-%E7%94%A8stream%E6%8A%8Alist%E8%BD%AC%E4%B8%BAmap)
+* [用stream把list转为map](./用stream把list转为map.md)
 * [用stream提取List Bean 中某一属性转List](https://github.com/913647909/913647909.github.io/wiki/%E7%94%A8stream%E6%8F%90%E5%8F%96List-Bean-%E4%B8%AD%E6%9F%90%E4%B8%80%E5%B1%9E%E6%80%A7%E8%BD%ACList)
 * [使用某分隔符拼接字符串数组(或List)](https://github.com/913647909/913647909.github.io/wiki/%E4%BD%BF%E7%94%A8%E6%9F%90%E5%88%86%E9%9A%94%E7%AC%A6%E6%8B%BC%E6%8E%A5%E5%AD%97%E7%AC%A6%E4%B8%B2%E6%95%B0%E7%BB%84(%E6%88%96List))
 * [JSON 序列化常用注解](https://github.com/913647909/913647909.github.io/wiki/JSON-%E5%BA%8F%E5%88%97%E5%8C%96%E5%B8%B8%E7%94%A8%E6%B3%A8%E8%A7%A3)
