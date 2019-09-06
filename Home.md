@@ -8,6 +8,7 @@
 ## MySQL:
 * [Mybatis动态SQL (if,choose,foreach)](./Mybatis动态SQL-(if,choose,foreach))
 * [SQL-INSERT-INTO-SELECT语句](./SQL-INSERT-INTO-SELECT语句)
+* [MySQL随机函数](./MySQL随机函数)
 
 ## Linux:
 * [centOS同步时间](./centOS同步时间)
