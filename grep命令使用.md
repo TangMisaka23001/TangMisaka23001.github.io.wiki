@@ -21,6 +21,12 @@ grep "[[:digit:]]\{1,3\}\.[[:digit:]]\{1,3\}\.[[:digit:]]\{1,3\}\.[[:digit:]]\{1
 grep str filename | wc -l
 ```
 
+分组统计(使用awk命令):
+```
+# [$1] 为需要统计的参数的位置 按空格分隔计算位置
+awk '{a[$1]=a[$1]+1}END{for (i in a)print i,a[i]}'
+```
+
 # zgrep
 对`.gz`后缀的文件使用
 ```
