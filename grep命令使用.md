@@ -1,3 +1,4 @@
+# grep
 示例:
 ```
 grep "str" file
@@ -18,4 +19,15 @@ grep "[[:digit:]]\{1,3\}\.[[:digit:]]\{1,3\}\.[[:digit:]]\{1,3\}\.[[:digit:]]\{1
 统计出现次数(借助wc命令):
 ```
 grep str filename | wc -l
+```
+
+# zgrep
+对`.gz`后缀的文件使用
+```
+zgrep "str" file.gz
+```
+# zcat
+对`.tar.gz`后缀文件使用
+```
+zcat file | grep str
 ```
