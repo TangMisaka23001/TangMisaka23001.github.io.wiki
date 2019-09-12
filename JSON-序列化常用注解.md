@@ -7,6 +7,6 @@
 @JSONField(serialize = false)
 ```
 使用fastJSON的时候不生效,换用下面注解:
-```
+```java
 @JsonIgnore
 ```
