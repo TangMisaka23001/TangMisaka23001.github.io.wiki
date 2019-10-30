@@ -1,5 +1,5 @@
 ## Java:
-* [用stream把list转为map](./用stream把list转为map)
+* [用stream把list转为map](./Java/用stream把list转为map)
 * [用stream提取List Bean 中某一属性转List](./用stream提取List-Bean-中某一属性转List)
 * [使用某分隔符拼接字符串数组(或List)](./使用某分隔符拼接字符串数组(或List))
 * [JSON 序列化常用注解](./JSON-序列化常用注解)
