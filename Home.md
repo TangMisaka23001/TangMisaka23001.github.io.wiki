@@ -5,6 +5,7 @@
 * [JSON 序列化常用注解](./JSON-序列化常用注解)
 * [SpringBoot使用Redis事务](./SpringBoot使用Redis事务)
 * [WebFlux相关](./WebFlux相关)
+* [SpringBoot处理404](./SpringBoot处理404)
 
 ## MySQL:
 * [Mybatis动态SQL (if,choose,foreach)](./Mybatis动态SQL-(if,choose,foreach))
